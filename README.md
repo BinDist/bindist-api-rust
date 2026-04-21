@@ -58,9 +58,8 @@ pre-release builds sit on the `Test` channel). Pass
 `X-Channel` header:
 
 ```rust
-use bindist::{Channel, Client, ListVersionsOptions};
+use bindist::{Channel, ListVersionsOptions};
 
-# async fn run(client: &Client) -> bindist::Result<()> {
 let versions = client
     .list_versions(
         "myapp",
@@ -70,8 +69,6 @@ let versions = client
         },
     )
     .await?;
-# Ok(())
-# }
 ```
 
 ## Errors

@@ -9,7 +9,7 @@ repository = "https://github.com/BinDist/bindist-api-rust"
 homepage = "https://bindist.eu"
 documentation = "https://docs.rs/bindist"
 readme = "README.md"
-keywords = ["bindist", "api-client", "sdk", "http-client"]
+keywords = ["bindist", "api-client", "sdk", "http-client", "async"]
 categories = ["api-bindings", "web-programming::http-client"]
 
 [dependencies]
