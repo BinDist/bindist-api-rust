@@ -6,6 +6,11 @@ rust-version = "1.80"
 description = "Rust client library for the BinDist Customer API"
 license = "MIT"
 repository = "https://github.com/BinDist/bindist-api-rust"
+homepage = "https://bindist.eu"
+documentation = "https://docs.rs/bindist"
+readme = "README.md"
+keywords = ["bindist", "api-client", "sdk", "http-client"]
+categories = ["api-bindings", "web-programming::http-client"]
 
 [dependencies]
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
